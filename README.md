@@ -59,17 +59,18 @@ The app authenticates with Plex, discovers reachable servers, loads music librar
 </table>
 <table align="center" style="border: none; border-collapse: collapse;">
   <tr style="border: none; background: none;">
-    <td align="center" style="border: none; background: none; padding: 10px;">
-      <img alt="Now Playing" src="https://github.com/fkick/WatchAmp/wiki/images/Watch_SignIn_Plex.png" style="max-height: 500px;" /><br />
+     <td align="center" style="border: none; background: none; padding: 10px;">
+      <img alt="Plex Sign-In" src="https://github.com/fkick/WatchAmp/wiki/images/Plex_Sign_in.png" style="max-height: 500px;" /><br />
     </td>
      <td align="center" style="border: none; background: none; padding: 10px;">
-      <img alt="Audiobook Now Playing Screen" src="https://github.com/fkick/WatchAmp/wiki/images/Plex_Sign_in.png" style="max-height: 500px;" /><br />
-    </td>
-     <td align="center" style="border: none; background: none; padding: 10px;">
-      <img alt="Lyrics Now Playing Screen" src="https://github.com/fkick/WatchAmp/wiki/images/Watch_SignIn_Jelly_QC.png" style="max-height: 500px;" /><br />
+      <img alt="Jellyfin Quick Connect" src="https://github.com/fkick/WatchAmp/wiki/images/Watch_SignIn_Jelly_QC.png" style="max-height: 500px;" /><br />
     </td>
       <td align="center" style="border: none; background: none; padding: 10px;">
-      <img alt="Lyrics Now Playing Screen" src="https://github.com/fkick/WatchAmp/wiki/images/Watch_SignIn_Nav_QC.png" style="max-height: 500px;" /><br />
+      <img alt="Navidrome Quick Connect" src="https://github.com/fkick/WatchAmp/wiki/images/Watch_SignIn_Nav_QC.png" style="max-height: 500px;" /><br />
+    </td>
+    </td>
+      <td align="center" style="border: none; background: none; padding: 10px;">
+      <img alt="Audiobookshelf" src="https://github.com/fkick/WatchAmp/wiki/images/Watch_SignIn_ABS.png" style="max-height: 500px;" /><br />
     </td>
   </tr>
 </table>
